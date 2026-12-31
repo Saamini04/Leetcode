@@ -36,4 +36,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/Saamini04/Leetcode/tree/master/0258-add-digits) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/Saamini04/Leetcode/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
